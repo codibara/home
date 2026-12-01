@@ -16,7 +16,7 @@ const THUMBNAILS = {
   },
   'blanket-and-acorn': {
     src: '/images/thumbnail-blanket.png',
-    alt: 'Blanket & Acorn cozy pixel online reading room App Store screenshot',
+    alt: 'Damyo cozy pixel online reading room App Store screenshot',
     bg: 'bg-[#1D1D1F]',
   },
   'grow-a-startup': {

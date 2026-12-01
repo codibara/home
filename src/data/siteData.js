@@ -79,7 +79,7 @@ export const WORKS = [
   },
   {
     id: 'blanket-and-acorn',
-    title: 'Blanket & Acorn',
+    title: 'Damyo',
     subtitle: 'Reading alone, yet staying together — a cozy forest pixel reading room.',
     categoryBadge: 'iOS App',
     awardBadge: null,
@@ -90,7 +90,7 @@ export const WORKS = [
       'Gentle jazz BGM, bonfire & rain white noise, reading logs, and acorn rewards',
     ],
     overview:
-      'Blanket & Acorn (담요와 도토리) is a tiny online pixel bookshop in the forest where readers gather quietly. Even without chatting, simply turning pages beside fellow animal avatars makes reading feel warmer.',
+      'Damyo (담요와 도토리) is a tiny online pixel bookshop in the forest where readers gather quietly. Even without chatting, simply turning pages beside fellow animal avatars makes reading feel warmer.',
     highlights: [
       'Live on the Apple App Store for iPhone & iPad',
       'Real-time sky transitions, wandering cats, jazz BGM, and white noise',
