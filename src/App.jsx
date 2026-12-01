@@ -209,9 +209,8 @@ export default function App() {
 
             <div className="mt-10 flex flex-col items-start justify-between gap-6 border-t border-[#E6E9EC] pt-6 sm:flex-row sm:items-end">
               <p className="max-w-md text-sm leading-relaxed text-[#5C6570] sm:text-base">
-                Codibara is a 3-person independent product studio. Just like a capybara, we get
-                along with everyone — crafting friendly, well-engineered apps that fit naturally
-                into everyday life.
+                Small team, big curiosity. Like a capybara, we build friendly digital products that
+                get along effortlessly with everyday life.
               </p>
               <button
                 type="button"
@@ -239,8 +238,8 @@ export default function App() {
                 Studio Profile
               </p>
               <p className="mt-1.5 text-xs leading-relaxed text-[#3E4C59]">
-                Joshua · Koo · Soyeong — building consumer web &amp; mobile products across time
-                zones.
+                Product · Design · Full-Stack Engineering — independent studio shipping iOS, web
+                apps, and playful experiments.
               </p>
               <a
                 href={`mailto:${CONTACT_EMAIL}`}
