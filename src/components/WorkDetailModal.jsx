@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { ArrowUpRight, Trophy, X } from 'lucide-react';
 import { WorkThumbnail } from './WorkThumbnail';
 
@@ -18,16 +19,25 @@ export function WorkDetailModal({ work, onClose }) {
 
   if (!work) return null;
 
-  return (
+  return createPortal(
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#1F242A]/60 p-4 backdrop-blur-xs"
+      className="fixed inset-0 z-[100] flex items-center justify-center p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-work-title"
-      onClick={onClose}
     >
+      {/* Dedicated backdrop layer isolated from the scrollable modal card */}
       <div
-        className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto border-2 border-[#3E4C59] bg-white shadow-2xl"
+        className="fixed inset-0 bg-[#1F242A]/65 backdrop-blur-xs"
+        style={{ backgroundColor: 'rgba(31, 36, 42, 0.65)' }}
+        aria-hidden="true"
+        onClick={onClose}
+      />
+
+      {/* Isolated opaque modal panel */}
+      <div
+        className="relative z-10 isolate max-h-[90vh] w-full max-w-2xl overflow-y-auto border-2 border-[#3E4C59] bg-[#FFFFFF] shadow-2xl"
+        style={{ backgroundColor: '#FFFFFF' }}
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -43,7 +53,7 @@ export function WorkDetailModal({ work, onClose }) {
           <WorkThumbnail workId={work.id} />
         </div>
 
-        <div className="p-6 sm:p-8">
+        <div className="bg-[#FFFFFF] p-6 sm:p-8">
           <div className="flex flex-wrap items-center gap-2">
             <span className="border border-[#DFD7B6] bg-[#F4F0D7] px-2.5 py-1 font-display text-[11px] font-bold text-[#3E4C59] uppercase">
               {work.categoryBadge}
@@ -109,6 +119,7 @@ export function WorkDetailModal({ work, onClose }) {
           </div>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
