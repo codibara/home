@@ -1,7 +1,7 @@
 {
   "name": "codibara",
   "private": true,
-  "version": "0.0.0",
+  "version": "2.0.0",
   "homepage": "https://github.com/codibara/home/#",
   "type": "module",
   "scripts": {
@@ -14,13 +14,9 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.0.9",
-    "framer-motion": "^12.10.5",
+    "lucide-react": "^0.511.0",
     "react": "^19.0.0",
-    "react-bootstrap-icons": "^1.11.5",
-    "react-dom": "^19.0.0",
-    "react-intersection-observer": "^9.16.0",
-    "react-router-dom": "^7.2.0",
-    "swiper": "^11.2.5"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.21.0",

@@ -1,73 +1,54 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
-@tailwind utilities;
-
 
 @theme {
-    --color-*: initial;
-    --color-primary: rgba(206,91,22,1);
-    --color-secondary: rgba(63,81,97,1);
-    --color-tertiary: rgba(240,237,207,1);
-    --color-subcolor: rgba(189,192,189,1);
-    --color-subcolor-light: rgba(234,234,234,1);
-    --color-body: rgb(22, 17, 17);
-    --color-onDark: rgba(245,245,245,1);
-    
-    --font-chivo: "Chivo Mono", monospace;
-    --font-noto: "Noto Sans", sans-serif;
+  --color-cream: #F4F0D7;
+  --color-cream-soft: #FAF8EE;
+  --color-orange-brand: #CE5B16;
+  --color-orange-hover: #B54D10;
+  --color-slate-navy: #3E4C59;
+  --color-slate-muted: #5C6570;
+  --color-cool-gray: #E6E9EC;
+  --color-ink: #1F242A;
+  --font-display: "Chivo Mono", "Chivo", monospace;
+  --font-sans: "Noto Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #FFFFFF;
   }
 
-*{
-    box-sizing: border-box;
-    scroll-behavior: smooth !important;
-}
-
-li {
-    list-style: none;
-}
-
-a:hover{
-    color: var(--color-primary);
-    cursor: pointer;
-}
-
-.link-hover:hover .chevronRight,
-.link-hover:hover p {
-  color: var(--color-primary);
-}
-
-.link-hover:hover div{
-  border-bottom: 1px solid var(--color-primary);
-}
-
-.grid-background{
-  background-image: url("/assets/grid.svg");
-}
-
-.carousel-button{
-  color: var(--color-secondary);
-}
-
-.carousel-button:hover{
-  color: var(--color-primary);
-}
-
-.swiper-wrapper{
-  display: flex;
-  align-items: center;
-}
-
-@layer components {
-    .nav-item {
-      font-family: var(--font-chivo);
-      color: var(--color-body);
-      height: 27px;
-    }
-
-    .nav-item:hover, .nav-item:active, .nav-item:focus{
-      color: var(--color-primary);
-      border-bottom: 2px solid var(--color-primary);
-      cursor: pointer;
-    }
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
   }
+}
+
+.bg-graph-paper {
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(to right, rgba(226, 219, 189, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 219, 189, 0.45) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@keyframes gentle-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+.animate-gentle-bounce {
+  animation: gentle-bounce 2s ease-in-out infinite;
+}
