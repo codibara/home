@@ -146,7 +146,7 @@ export const TEAM_MEMBERS = [
   {
     name: 'Joshua',
     role: 'Product Owner',
-    image: '/images/member-joshua.jpg',
+    image: '/assets/Joshua-mobile.png',
     mobileBandClass: 'bg-[#F4F0D7] text-[#1F242A]',
     roleColorClass: 'text-[#5C6570]',
     bio: 'Shapes product vision, strategy, and user-centered priorities across every Codibara launch.',
@@ -154,7 +154,7 @@ export const TEAM_MEMBERS = [
   {
     name: 'Koo',
     role: 'Full Stack Engineer',
-    image: '/images/member-koo.jpg',
+    image: '/assets/Tony-mobile.png',
     mobileBandClass: 'bg-[#CE5B16] text-[#FAF8EE]',
     roleColorClass: 'text-[#FAF8EE]/90',
     bio: 'Architects and builds resilient web & mobile experiences from backend APIs to crisp front-end interactions.',
@@ -162,7 +162,7 @@ export const TEAM_MEMBERS = [
   {
     name: 'Soyeong',
     role: 'Project Manager & Designer',
-    image: '/images/member-soyeong.jpg',
+    image: '/assets/Soy-mobile.png',
     mobileBandClass: 'bg-[#E6E9EC] text-[#1F242A]',
     roleColorClass: 'text-[#5C6570]',
     bio: 'Bridges brand storytelling, UI/UX design, and smooth project delivery from idea to release.',

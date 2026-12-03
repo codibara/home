@@ -224,12 +224,24 @@ export default function App() {
 
           {/* Right Architectural Column (3-Capybara Illustration + Studio Metadata + Metrics) */}
           <div className="flex flex-col justify-between bg-[#FAF8EE] lg:col-span-4">
-            <div className="border-b border-[#3E4C59] bg-[#F4F0D7] p-6">
-              <img
-                src="/images/team-group-3.jpg"
-                alt="Illustration of the three Codibara team capybaras: Joshua holding a leaf, Koo on a laptop, and Soyeong holding a sketchpad"
-                className="mx-auto h-52 w-full object-contain"
-              />
+            <div className="border-b border-[#3E4C59] bg-[#F4F0D7] px-5 pt-7 pb-5">
+              <div className="mx-auto flex h-48 max-w-sm items-end justify-center gap-3">
+                <img
+                  src="/assets/Joshua-mobile.png"
+                  alt="Joshua capybara character"
+                  className="h-44 w-1/3 object-contain object-bottom"
+                />
+                <img
+                  src="/assets/Tony-mobile.png"
+                  alt="Koo capybara character with laptop"
+                  className="h-40 w-1/3 object-contain object-bottom"
+                />
+                <img
+                  src="/assets/Soy-mobile.png"
+                  alt="Soyeong capybara character"
+                  className="h-40 w-1/3 object-contain object-bottom"
+                />
+              </div>
             </div>
 
             {/* Balanced Studio Info Strip */}
