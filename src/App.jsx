@@ -227,9 +227,9 @@ export default function App() {
             <div className="border-b border-[#3E4C59] bg-[#F4F0D7] px-5 pt-7 pb-5">
               <div className="mx-auto flex h-48 max-w-sm items-end justify-center gap-3">
                 <img
-                  src="/assets/Joshua-mobile.png"
+                  src="/assets/Soy-mobile.png"
                   alt="Joshua capybara character"
-                  className="h-44 w-1/3 object-contain object-bottom"
+                  className="h-40 w-1/3 object-contain object-bottom"
                 />
                 <img
                   src="/assets/Tony-mobile.png"
@@ -237,9 +237,9 @@ export default function App() {
                   className="h-40 w-1/3 object-contain object-bottom"
                 />
                 <img
-                  src="/assets/Soy-mobile.png"
+                  src="/assets/Joshua-mobile.png"
                   alt="Soyeong capybara character"
-                  className="h-40 w-1/3 object-contain object-bottom"
+                  className="h-44 w-1/3 object-contain object-bottom"
                 />
               </div>
             </div>

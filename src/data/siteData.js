@@ -146,7 +146,7 @@ export const TEAM_MEMBERS = [
   {
     name: 'Joshua',
     role: 'Product Owner',
-    image: '/assets/Joshua-mobile.png',
+    image: '/assets/Soy-mobile.png',
     mobileBandClass: 'bg-[#F4F0D7] text-[#1F242A]',
     roleColorClass: 'text-[#5C6570]',
     bio: 'Shapes product vision, strategy, and user-centered priorities across every Codibara launch.',
@@ -162,7 +162,7 @@ export const TEAM_MEMBERS = [
   {
     name: 'Soyeong',
     role: 'Project Manager & Designer',
-    image: '/assets/Soy-mobile.png',
+    image: '/assets/Joshua-mobile.png',
     mobileBandClass: 'bg-[#E6E9EC] text-[#1F242A]',
     roleColorClass: 'text-[#5C6570]',
     bio: 'Bridges brand storytelling, UI/UX design, and smooth project delivery from idea to release.',
